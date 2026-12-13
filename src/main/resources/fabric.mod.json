@@ -8,8 +8,9 @@
 		"Khattu7!"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/pattu-khattu",
+		"sources": "https://github.com/lazynkr/Pattu"
+
 	},
 	"license": "MIT",
 	"icon": "assets/pattu/icon.png",
