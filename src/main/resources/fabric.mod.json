@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "pattu",
+	"version": "${version}",
+	"name": "Pattu",
+	"description": "Party manager for Hypixel Skyblock or overall in general. Save player groups and invite them with one click.",
+	"authors": [
+		"Khattu7!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/pattu/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"pl.pattu.Pattu"
+		],
+		"client": [
+			"pl.pattu.client.PattuClient"
+		]
+	},
+	"mixins": [
+		"pattu.mixins.json",
+		{
+			"config": "pattu.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
