@@ -23,13 +23,6 @@
 			"pl.pattu.client.PattuClient"
 		]
 	},
-	"mixins": [
-		"pattu.mixins.json",
-		{
-			"config": "pattu.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.2",
